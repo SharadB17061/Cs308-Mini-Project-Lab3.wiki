@@ -1,7 +1,6 @@
 # Design
 
 
-***
 This document will give the design of the software
 
 ## Environment
