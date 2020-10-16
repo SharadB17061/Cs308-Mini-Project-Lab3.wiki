@@ -1,1 +1,1 @@
-First Page
+This is the wiki page for Text Analyser
