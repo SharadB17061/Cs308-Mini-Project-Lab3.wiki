@@ -1,4 +1,4 @@
-## Aim:
+## Aim
 This software provides a GUI to choose a plain ASCII text file and analyse the sentences in it.
 
 ## Input Format
