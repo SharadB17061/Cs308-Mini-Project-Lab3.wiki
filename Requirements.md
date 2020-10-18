@@ -13,8 +13,6 @@ TextAnalyst v1.0.0
 ### Date
 23.10.2020
 
-## Features
-
 ### Milestones
 <ul>
 <li>Create a GUI interface </li>
