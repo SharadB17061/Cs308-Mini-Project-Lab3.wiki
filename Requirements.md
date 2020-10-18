@@ -10,7 +10,7 @@ This product is intended for the course instructor of CS308, IIT Mandi.
 ### Release name
 TextAnalyst v1.0.0
 
-### Date
+### Release Date
 23.10.2020
 
 ### Milestones
