@@ -4,7 +4,7 @@ To develop a solution that aligns with consumer requirements, and is convenient 
 ### Goals
 Develop a GUI which can be used to select a plain text file and output the statistics relevant to user.
 ### Personas
-This product is intended for the course instructor of CS308, IIT Mandi.
+This product is intended for the course instructor of CS308, Aug - Dec 2020, IIT Mandi.
 
 ## Release
 ### Release name
