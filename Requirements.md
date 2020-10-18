@@ -3,8 +3,6 @@
 To develop a solution that aligns with consumer requirements, and is convenient & intuitive to use.
 ### Goals
 Develop a GUI which can be used to select a plain text file and output the statistics relevant to user.
-### Initiatives
-List strategic product initiatives
 ### Personas
 This product is intended for the course instructor of CS308, IIT Mandi.
 
