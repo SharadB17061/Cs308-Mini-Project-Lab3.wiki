@@ -19,10 +19,12 @@ TextAnalyst v1.0.0
 List the key features included in the release
 
 ### Milestones
-Create a GUI interface <br />
-Implement text file selection <br />
-Calculate relevant statistics <br />
-Visualize statistics <br />
+<ul>
+<li>Create a GUI interface </li>
+<li>Implement text file selection </li>
+<li>Calculate relevant statistics </li>
+<li>Visualize statistics </li>
+</ul>
 
 ### Dependencies
 Tkinter
@@ -32,12 +34,14 @@ Tkinter
 Users can browse their file system, select an input text file, and view the contents of different files and their analyses with a click of a button.
 
 ### Relevant Statistics
-The software analyzes the sentences and provides statistics about the frequency of words (avoiding articles, prepostions and common parts of speech). <br />
-Word count <br />
-Sentence count <br />
-Newline count <br />
-Words occurring with highest and lowest frequency <br />
-Extract sentences containing any word from the given set of keywords <br />
+The software analyzes the sentences and provides statistics about the frequency of words (avoiding articles, prepostions and common parts of speech).
+<ul>
+<li>Word count</li>
+<li>Sentence count</li>
+<li>Newline count</li>
+<li>Words occurring with highest and lowest frequency</li>
+<li>Extract sentences containing any word from the given set of keywords</li>
+</ul>
 
 ### Visualize statistics
 The statistics are required to be visualized in forms of histograms.
