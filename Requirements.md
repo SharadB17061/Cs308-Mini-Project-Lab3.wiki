@@ -13,8 +13,7 @@ TextAnalyst v1.0.0
 ### Date
 23.10.2020
 
-### Features
-List the key features included in the release
+## Features
 
 ### Milestones
 <ul>
