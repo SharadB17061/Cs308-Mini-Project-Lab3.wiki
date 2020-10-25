@@ -1,19 +1,19 @@
-## Objective
-### Vision
+# Objective
+## Vision
 To develop a solution that aligns with consumer requirements, and is convenient & intuitive to use.
-### Goals
-Develop a GUI which can be used to select a plain text file and output the statistics relevant to user.
-### Personas
+## Goals
+Develop a GUI which can be used to select a plain text file and output the statistics relevant to the user.
+## Personas
 This product is intended for the course instructor of CS308, Aug - Dec 2020, IIT Mandi.
 
-## Release
-### Release name
-TextAnalyst v1.0.0
+# Release
+## Release name
+TextAnalyzer v1.0.0
 
-### Release Date
-23.10.2020
+## Release Date
+25.10.2020
 
-### Milestones
+## Milestones
 <ul>
 <li>Create a GUI interface </li>
 <li>Implement text file selection </li>
@@ -21,22 +21,31 @@ TextAnalyst v1.0.0
 <li>Visualize statistics </li>
 </ul>
 
-### Dependencies
+## Dependencies
 Tkinter
+Matplotlib
+Numpy
 
-## Features
-### GUI
+# Features
+## GUI
 Users can browse their file system, select an input text file, and view the contents of different files and their analyses with a click of a button.
 
-### Relevant Statistics
+## Relevant Statistics
 The software analyzes the sentences and provides statistics about the frequency of words (avoiding articles, prepostions and common parts of speech).
 <ul>
 <li>Word count</li>
 <li>Sentence count</li>
 <li>Newline count</li>
 <li>Words occurring with highest and lowest frequency</li>
-<li>Extract sentences containing any word from the given set of keywords</li>
+<li>Frequencies of all unique words</li>
 </ul>
 
-### Visualize statistics
-The statistics are required to be visualized in forms of histograms.
+## Visualize statistics
+The frequencies are required to be visualized in forms of histograms.
+
+## Keyword sentence extraction
+The software provides an interface to choose a file with a list of keywords. Using this, the software extracts all sentences containing one or more keywords from the first file
+**Format** The keywords file is supposed to have keywords separated by newlines
+
+## Error Handling
+The software implements checks to ensure secure file access. Error messages are displayed on the top banner in such cases.
