@@ -1,14 +1,16 @@
-## Design Document
-
-
-This document will give the design of the software
-
 ## Environment
-List the technologies associated with it. The implementation will be in Python 3, with Tkinter for the GUI.
+The app is implemented in Python 3, with Tkinter for the GUI.
 
 ## Configuration File
 To handle and parse the config file, Python's ConfigParser module will be used.
 
 ## Design
-Describe how the various functionalities are designed etc. Search: The data from the data file will be read and the search string searched line-by-line. If the SelectAll option is not chosen, the search will end after the first match. The above is done by:
-
+The GUI is split into two side, the left shows relevant information regarding the selected file, and the right pane provides the user with 5 buttons with different functions:
+1. **Browse Files** opens up a file browser in the current directory. On choosing a file, the app populates the left side with 
+    - the count of words, sentences, newlines
+    - the most and least frequent word(s)
+    - the frequencies of all the words
+2. **Update File** reads the file again and refreshes statistics
+3. **Show Histogram** plots the frequencies of the words in a histogram
+4. **Browse Keyword File** opens up a file browser in the current directory to choose the file with keywords.
+5. **Keyword Sentences** opens up a new window and displays all the sentences from the main file that contain one or more keywords from the keyword file.
