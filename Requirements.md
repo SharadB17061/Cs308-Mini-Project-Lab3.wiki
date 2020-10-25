@@ -22,9 +22,9 @@ TextAnalyzer v1.0.0
 </ul>
 
 ## Dependencies
-Tkinter
-Matplotlib
-Numpy
+* Tkinter
+* Matplotlib
+* Numpy
 
 # Features
 ## GUI
