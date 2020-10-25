@@ -1,3 +1,23 @@
+Table of Contents
+=================
+
+   * [Objective](#objective)
+      * [Vision](#vision)
+      * [Goals](#goals)
+      * [Personas](#personas)
+   * [Release](#release)
+      * [Release name](#release-name)
+      * [Release Date](#release-date)
+      * [Milestones](#milestones)
+      * [Dependencies](#dependencies)
+   * [Features](#features)
+      * [GUI](#gui)
+      * [Relevant Statistics](#relevant-statistics)
+      * [Visualize statistics](#visualize-statistics)
+      * [Keyword sentence extraction](#keyword-sentence-extraction)
+      * [Error Handling](#error-handling)
+
+
 # Objective
 ## Vision
 To develop a solution that aligns with consumer requirements, and is convenient & intuitive to use.
