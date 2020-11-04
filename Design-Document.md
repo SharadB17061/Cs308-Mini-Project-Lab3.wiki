@@ -20,10 +20,6 @@ Numpy and Matplotlib.pyplot - Used to create histogram.
 
 Os - Used to remove temporary intermediate text files created during selection of sentences with keywords. 
 
-## Other design-related things
-
-## Database & Schema
-
 ## Environment
 The app is implemented in Python 3, with Tkinter for the GUI.
 
