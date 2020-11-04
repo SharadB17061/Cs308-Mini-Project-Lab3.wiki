@@ -1,6 +1,10 @@
 ## Data Structures
+Dictionary - Used to store unique words and their respective frequncy in the text file.
+Lists - Used to store skip words.
 
 ## Tradeoffs
+Time Complexity - O(nlogn)
+Space Complexity -  O(n)
 
 ## Libraries
 
