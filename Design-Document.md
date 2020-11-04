@@ -3,7 +3,14 @@
 ## Tradeoffs
 
 ## Libraries
-
+from tkinter import *
+from tkinter import filedialog 
+from tkinter import scrolledtext
+from string import punctuation
+from collections import OrderedDict 
+import numpy as np
+import matplotlib.pyplot as plt
+import os
 ## Other design-related things
 
 ## Database & Schema
