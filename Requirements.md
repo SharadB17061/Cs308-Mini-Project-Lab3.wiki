@@ -1,56 +1,17 @@
-Table of Contents
-=================
+## 1. Introduction
+### 1.1 Need and Purpose
+There is a need for a convenient solution for analyzing plaintext files and extracting statistics and key sentences from it. 
+TextAnalyzer fills these need by providing a GUI which can be used to select a plain text file and output the statistics relevant to the user. It allows the user to provide a file with keywords and extract all the sentences containing keywords from the original file.
+### 1.2 Intended Audience
+While the software is intuitive to use, this document is intended for any user who wishes to understand the software's advanced features and capabilities.
 
-   * [Objective](#objective)
-      * [Vision](#vision)
-      * [Goals](#goals)
-      * [Personas](#personas)
-   * [Release](#release)
-      * [Release name](#release-name)
-      * [Release Date](#release-date)
-      * [Milestones](#milestones)
-      * [Dependencies](#dependencies)
-   * [Features](#features)
-      * [GUI](#gui)
-      * [Relevant Statistics](#relevant-statistics)
-      * [Visualize statistics](#visualize-statistics)
-      * [Keyword sentence extraction](#keyword-sentence-extraction)
-      * [Error Handling](#error-handling)
+## 2. Description
+### 2.1 Features
+_Text Analyzer_ is a minimal Python application that is installed and run locally. It is intended for novice users and is quite intuitive, with extensive error checking to ensure correct usage.
 
-
-# Objective
-## Vision
-To develop a solution that aligns with consumer requirements, and is convenient & intuitive to use.
-## Goals
-Develop a GUI which can be used to select a plain text file and output the statistics relevant to the user.
-## Personas
-This product is intended for the course instructor of CS308, Aug - Dec 2020, IIT Mandi.
-
-# Release
-## Release name
-TextAnalyzer v1.0.0
-
-## Release Date
-25.10.2020
-
-## Milestones
-<ul>
-<li>Create a GUI interface </li>
-<li>Implement text file selection </li>
-<li>Calculate relevant statistics </li>
-<li>Visualize statistics </li>
-</ul>
-
-## Dependencies
-* Tkinter
-* Matplotlib
-* Numpy
-
-# Features
-## GUI
-Users can browse their file system, select an input text file, and view the contents of different files and their analyses with a click of a button.
-
-## Relevant Statistics
+### 2.2 Functions
+The software accepts a plaintext file as input for the text and keywords. It has the following functionality:
+#### 2.2.1 Relevant Statistics
 The software analyzes the sentences and provides statistics about the frequency of words (avoiding articles, prepostions and common parts of speech).
 <ul>
 <li>Word count</li>
@@ -59,13 +20,22 @@ The software analyzes the sentences and provides statistics about the frequency 
 <li>Words occurring with highest and lowest frequency</li>
 <li>Frequencies of all unique words</li>
 </ul>
+The software has a refresh functionality to update these statistics dynamically when the text file changes on disk.
 
-## Visualize statistics
+#### 2.2.2 Visualize statistics
 The frequencies are required to be visualized in forms of histograms.
 
-## Keyword sentence extraction
+#### 2.2.3 Keyword sentence extraction
 The software provides an interface to choose a file with a list of keywords. Using this, the software extracts all sentences containing one or more keywords from the first file
 **Format** The keywords file is supposed to have keywords separated by newlines
 
-## Error Handling
-The software implements checks to ensure secure file access. Error messages are displayed on the top banner in such cases.
+### 2.3 Users
+1. Students
+2. Teachers
+
+### 2.4 Operating Environment
+#### 2.4.1 Hardware
+_Text Analyzer_ requires an entry-level computer without any considerable memory requirements.
+
+#### 2.4.2 Software
+The _Text Analyzer_ software can be run on any OS that has a Python3 interpreter.
