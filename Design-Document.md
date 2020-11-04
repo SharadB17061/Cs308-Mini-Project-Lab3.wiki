@@ -1,5 +1,5 @@
 ## Data Structures
-Dictionary - Used to store unique words and their respective frequncy in the text file.
+Dictionary - Used to store unique words and their respective frequncy in the text file. <br>
 Lists - Used to store skip words.
 
 ## Tradeoffs
