@@ -3,14 +3,19 @@
 ## Tradeoffs
 
 ## Libraries
-from tkinter import *
-from tkinter import filedialog 
-from tkinter import scrolledtext
-from string import punctuation
-from collections import OrderedDict 
-import numpy as np
-import matplotlib.pyplot as plt
-import os
+
+Tkinter.filedialog - Used to create dialog boxes for browsing files.
+
+Tkinter.scrolledtext - Used to implement scrollable windows. 
+
+String.punctuation - Used to strip words of punctuation marks.
+
+Collections.OrderedDict - An ordered dictionary preserves the order in which keys are inserted. 
+
+Numpy and Matplotlib.pyplot - Used to create histogram. 
+
+Os - Used to remove temporary intermediate text files created during selection of sentences with keywords. 
+
 ## Other design-related things
 
 ## Database & Schema
