@@ -1,3 +1,13 @@
+## Data Structures
+
+## Tradeoffs
+
+## Libraries
+
+## Other design-related things
+
+## Database & Schema
+
 ## Environment
 The app is implemented in Python 3, with Tkinter for the GUI.
 
