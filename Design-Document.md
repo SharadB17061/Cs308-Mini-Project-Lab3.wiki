@@ -1,5 +1,5 @@
 ## Data Structures
-Dictionary - Used to store unique words and their respective frequncy in the text file. <br>
+Dictionary - Used to store unique words and their respective frequency in the text file. <br>
 Lists - Used to store skip words.
 
 ## Complexity
@@ -16,9 +16,11 @@ String.punctuation - Used to strip words of punctuation marks.
 
 Collections.OrderedDict - An ordered dictionary preserves the order in which keys are inserted. 
 
-Numpy and Matplotlib.pyplot - Used to create histogram. 
+Numpy and Matplotlib.pyplot - Used to create a histogram. 
 
-Os - Used to remove temporary intermediate text files created during selection of sentences with keywords. 
+Os - Used to remove temporary intermediate text files created during the selection of sentences with keywords. 
+
+## Other design-related things
 
 ## Environment
 The app is implemented in Python 3, with Tkinter for the GUI.
