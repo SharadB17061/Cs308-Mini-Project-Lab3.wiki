@@ -1,3 +1,21 @@
+Table of Contents
+=================
+
+      * [1. Introduction](#1-introduction)
+         * [1.1 Need and Purpose](#11-need-and-purpose)
+         * [1.2 Intended Audience](#12-intended-audience)
+      * [2. Description](#2-description)
+         * [2.1 Features](#21-features)
+         * [2.2 Functions](#22-functions)
+            * [2.2.1 Relevant Statistics](#221-relevant-statistics)
+            * [2.2.2 Visualize statistics](#222-visualize-statistics)
+            * [2.2.3 Keyword sentence extraction](#223-keyword-sentence-extraction)
+         * [2.3 Users](#23-users)
+         * [2.4 Operating Environment](#24-operating-environment)
+            * [2.4.1 Hardware](#241-hardware)
+            * [2.4.2 Software](#242-software)
+
+
 ## 1. Introduction
 ### 1.1 Need and Purpose
 There is a need for a convenient solution for analyzing plaintext files and extracting statistics and key sentences from it. 
